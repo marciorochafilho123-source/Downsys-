@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOWNSYS Installer</title>
+<style>
+body {
+  margin: 0;
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+main {
+  width: 85%;
+  max-width: 420px;
+  background: #111d30;
+  border: 1px solid #168cff;
+  border-radius: 18px;
+  padding: 22px;
+}
+h1 { color: #168cff; }
+button, select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border-radius: 9px;
+  border: 0;
+}
+button {
+  background: #168cff;
+  color: white;
+  font-weight: bold;
+}
+#result { color: #7fc3ff; }
+</style>
+</head>
+<body>
+<main>
+<h1>DOWNSYS</h1>
+<p>Instalador experimental</p>
+
+<label for="policy">Política de preservação:</label>
+<select id="policy">
+<option value="keep_all">Manter tudo</option>
+<option value="keep_files_and_data">Manter arquivos e dados</option>
+<option value="clean_install">Instalação limpa</option>
+</select>
+
+<button onclick="showPolicy()">Continuar</button>
+<p id="result">Aguardando seleção...</p>
+</main>
+
+<script>
+function showPolicy() {
+  const policy = document.getElementById("policy").value;
+  const names = {
+    keep_all: "Preservar arquivos, dados e configurações.",
+    keep_files_and_data: "Preservar arquivos e dados.",
+    clean_install: "Instalação limpa: dados existentes podem ser apagados."
+  };
+
+  document.getElementById("result").textContent =
+    names[policy] + " Esta é apenas uma demonstração.";
+}
+</script>
+</body>
+</html>
