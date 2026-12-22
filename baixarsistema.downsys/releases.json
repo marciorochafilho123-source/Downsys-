@@ -1,0 +1,21 @@
+{
+  "project": "DOWNSYS",
+  "version": "1.0.0",
+  "releases": {
+    "android": {
+      "provider": "Android Open Source Project",
+      "official": "https://source.android.com/",
+      "format": "IMG"
+    },
+    "ios": {
+      "provider": "Apple",
+      "official": "https://support.apple.com/",
+      "format": "IPSW"
+    },
+    "windows": {
+      "provider": "Microsoft",
+      "official": "https://www.microsoft.com/software-download/",
+      "format": "ISO"
+    }
+  }
+}
