@@ -1,0 +1,5 @@
+
+# DOWNSYS 0.1
+# Não há dependências externas.
+# O leitor utiliza apenas bibliotecas nativas do Python:
+# json, zipfile, sys e os.
