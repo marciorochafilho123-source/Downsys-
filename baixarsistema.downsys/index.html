@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -5,56 +6,150 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DOWNSYS</title>
 <style>
+* { box-sizing: border-box; }
+
 body {
+  margin: 0;
   background: #080d18;
   color: white;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px;
   text-align: center;
+  background: #101d31;
+  border-bottom: 2px solid #008cff;
+}
+
+h1 { color: #00aaff; }
+
+main {
+  max-width: 850px;
+  margin: auto;
   padding: 20px;
 }
-h1 { color: #00aaff; }
+
 .card {
   background: #142238;
-  padding: 22px;
-  margin: 15px auto;
+  border: 1px solid #087ac0;
   border-radius: 15px;
-  max-width: 350px;
+  padding: 20px;
+  margin: 16px 0;
 }
+
 button {
   background: #008cff;
   color: white;
-  border: 0;
-  padding: 13px 25px;
+  border: none;
   border-radius: 9px;
+  padding: 13px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  background: #005ca8;
+}
+
+.status {
+  color: #42caff;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8294aa;
 }
 </style>
 </head>
+
 <body>
 
-<h1>DOWNSYS</h1>
-<p>Download de sistemas operacionais</p>
+<header>
+  <h1>DOWNSYS</h1>
+  <p>Download Center • System Manager</p>
+  <small>Versão 1.0.0</small>
+</header>
 
-<div class="card">
-<h2>🤖 Android</h2>
-<button onclick="DOWNSYS.downloadSystem('android')">
-Consultar Android
-</button>
-</div>
+<main>
 
-<div class="card">
-<h2>🍎 iOS</h2>
-<button onclick="DOWNSYS.downloadSystem('ios')">
-Consultar iOS
-</button>
-</div>
+  <section class="card">
+    <h2>🤖 Android</h2>
+    <p>Consulte sistemas Android oficiais e compatíveis.</p>
+    <button onclick="consultar('android')">
+      Consultar Android
+    </button>
+  </section>
 
-<div class="card">
-<h2>🪟 Windows</h2>
-<button onclick="DOWNSYS.downloadSystem('windows')">
-Consultar Windows
-</button>
-</div>
+  <section class="card">
+    <h2>🍎 iOS</h2>
+    <p>Consulte firmware oficial para iPhone.</p>
+    <button onclick="consultar('ios')">
+      Consultar iOS
+    </button>
+  </section>
+
+  <section class="card">
+    <h2>🪟 Windows</h2>
+    <p>Consulte imagens oficiais do Windows.</p>
+    <button onclick="consultar('windows')">
+      Consultar Windows
+    </button>
+  </section>
+
+  <section class="card">
+    <h2>📥 Gerenciador de downloads</h2>
+    <div id="downloads">
+      <p>Nenhum download iniciado.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🔐 Segurança</h2>
+    <p>Verificação de integridade SHA-256.</p>
+    <p class="status" id="security">
+      Verificador disponível.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  DOWNSYS © 2026
+  <p>Sua tecnologia, seu sistema.</p>
+</footer>
 
 <script src="./downloader.js"></script>
+<script src="./verifier.js"></script>
+<script src="./download-manager.js"></script>
+
+<script>
+function consultar(system) {
+  const nomes = {
+    android: "Android",
+    ios: "iOS",
+    windows: "Windows"
+  };
+
+  const urls = {
+    android: "https://source.android.com/",
+    ios: "https://support.apple.com/",
+    windows: "https://www.microsoft.com/software-download/"
+  };
+
+  if (!urls[system]) return;
+
+  if (window.DOWNSYSDownloadManager) {
+    window.DOWNSYSDownloadManager.add(
+      nomes[system],
+      urls[system]
+    );
+  }
+
+  window.open(urls[system], "_blank");
+}
+</script>
+
 </body>
 </html>
