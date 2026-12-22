@@ -1,0 +1,24 @@
+{
+  "name": "DOWNSYS Compatibility",
+  "version": "1.0.0",
+  "checks": {
+    "android": [
+      "device_model",
+      "architecture",
+      "bootloader",
+      "firmware"
+    ],
+    "ios": [
+      "iphone_model",
+      "firmware_signature",
+      "apple_compatibility"
+    ],
+    "windows": [
+      "processor",
+      "architecture",
+      "memory",
+      "storage"
+    ]
+  },
+  "block_incompatible_installation": true
+}
