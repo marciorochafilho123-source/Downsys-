@@ -1,0 +1,19 @@
+{
+  "project": "DOWNSYS",
+  "version": "1.0.0",
+  "release": "initial",
+  "platforms": {
+    "android": {
+      "supported": true,
+      "format": "APK"
+    },
+    "ios": {
+      "supported": true,
+      "format": "IPSW"
+    },
+    "windows": {
+      "supported": true,
+      "format": "EXE"
+    }
+  }
+}
