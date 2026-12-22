@@ -1,0 +1,22 @@
+
+{
+  "format": "downsys",
+  "version": "0.1",
+  "name": "DOWNSYS",
+  "package": "DISCO",
+  "components": {
+    "android": "cell.apk",
+    "ios": "cell.ipa"
+  },
+  "installation": {
+    "default_policy": "keep_all",
+    "available_policies": [
+      "keep_all",
+      "keep_files_and_data",
+      "clean_install"
+    ],
+    "requires_confirmation": true
+  },
+  "mode": "experimental",
+  "automatic_install": false
+}
