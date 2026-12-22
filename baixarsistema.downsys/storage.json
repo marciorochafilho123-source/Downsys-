@@ -1,0 +1,14 @@
+{
+  "name": "DOWNSYS Storage",
+  "version": "1.0.0",
+  "files": [
+    {
+      "id": "windows11",
+      "filename": "Windows11_client_x64_pt_br_26300_9457.iso",
+      "size": "8.73 GB",
+      "platform": "windows",
+      "storage": "pending",
+      "download_url": null
+    }
+  ]
+}
