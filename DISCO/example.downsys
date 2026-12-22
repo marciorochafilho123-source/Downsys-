@@ -1,0 +1,9 @@
+
+{
+  "format": "downsys",
+  "version": "0.1",
+  "name": "Meu primeiro pacote DOWNSYS",
+  "config": "downsys.config.json",
+  "policy": "keep_all",
+  "automatic_install": false
+}
