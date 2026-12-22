@@ -1,0 +1,20 @@
+{
+  "name": "DOWNSYS Installer",
+  "version": "1.0.0",
+  "installers": {
+    "android": {
+      "package": "cell.apk",
+      "format": "APK"
+    },
+    "ios": {
+      "package": "cell.ipa",
+      "format": "IPA"
+    },
+    "windows": {
+      "package": "cell.exe",
+      "format": "EXE"
+    }
+  },
+  "verify_integrity": true,
+  "check_compatibility": true
+}
