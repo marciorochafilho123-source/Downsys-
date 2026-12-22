@@ -1,27 +1,33 @@
 {
   "name": "DOWNSYS System Catalog",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "systems": [
+    {
+      "id": "windows11",
+      "name": "Windows 11",
+      "version": "26300.9457",
+      "file": "Windows11_client_x64_pt_br_26300_9457.iso",
+      "format": "ISO",
+      "architecture": "x64",
+      "language": "pt-BR",
+      "size": "8.73 GB",
+      "source": "local",
+      "location": "Downloads",
+      "available": true
+    },
     {
       "id": "android",
       "name": "Android",
-      "type": "mobile",
-      "source": "https://source.android.com/",
-      "download_type": "official"
+      "format": "GSI",
+      "source": "https://developer.android.com/topic/generic-system-image/releases",
+      "available": false
     },
     {
       "id": "ios",
       "name": "iOS",
-      "type": "mobile",
+      "format": "IPSW",
       "source": "https://support.apple.com/",
-      "download_type": "official"
-    },
-    {
-      "id": "windows",
-      "name": "Windows",
-      "type": "desktop",
-      "source": "https://www.microsoft.com/software-download/",
-      "download_type": "official"
+      "available": false
     }
   ]
 }
