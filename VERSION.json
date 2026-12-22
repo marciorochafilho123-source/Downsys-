@@ -1,0 +1,19 @@
+
+{
+  "project": "DOWNSYS",
+  "version": "0.1.0",
+  "format_version": "0.1",
+  "release": "Experimental",
+  "build": 1,
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "features": {
+    "package_reader": true,
+    "package_builder": true,
+    "package_validator": true,
+    "visual_installer_demo": true,
+    "real_os_installation": false
+  }
+}
