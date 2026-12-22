@@ -1,0 +1,11 @@
+{
+  "name": "DOWNSYS",
+  "version": "1.0.0",
+  "systems": {
+    "android": "cell.apk",
+    "ios": "cell.ipa",
+    "windows": "cell.exe"
+  },
+  "download_enabled": true,
+  "integrity_check": true
+}
