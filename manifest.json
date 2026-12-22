@@ -1,0 +1,22 @@
+{
+  "format": "downsys",
+  "version": "1.0",
+  "name": "Baixar Sistemas",
+  "packages": [
+    {
+      "name": "Android",
+      "file": "cell.apk",
+      "platform": "android"
+    },
+    {
+      "name": "iOS",
+      "file": "cell.ipa",
+      "platform": "ios"
+    },
+    {
+      "name": "Windows",
+      "file": "cell.exe",
+      "platform": "windows"
+    }
+  ]
+}
