@@ -1,0 +1,24 @@
+{
+  "name": "DOWNSYS Downloads",
+  "version": "1.0.0",
+  "downloads": [
+    {
+      "id": "android",
+      "name": "Android",
+      "extension": ".apk",
+      "enabled": true
+    },
+    {
+      "id": "ios",
+      "name": "iOS",
+      "extension": ".ipa",
+      "enabled": true
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "extension": ".exe",
+      "enabled": true
+    }
+  ]
+}
