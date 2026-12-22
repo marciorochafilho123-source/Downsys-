@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOWNSYS Reader</title>
+<style>
+body {
+  background: #080d18;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px 15px;
+}
+.box {
+  max-width: 420px;
+  margin: auto;
+  padding: 25px;
+  background: #14243a;
+  border: 1px solid #168cff;
+  border-radius: 15px;
+}
+input, button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+button {
+  background: #168cff;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+}
+#result { color: #8ccaff; }
+</style>
+</head>
+<body>
+<div class="box">
+<h1>DOWNSYS Reader</h1>
+<p>Leitor demonstrativo de pacotes</p>
+
+<input type="file" id="file" accept=".downsys,.zip">
+<button onclick="readFile()">Verificar pacote</button>
+
+<p id="result">Aguardando arquivo...</p>
+</div>
+
+<script>
+async function readFile() {
+  const file = document.getElementById("file").files[0];
+  const result = document.getElementById("result");
+
+  if (!file) {
+    result.textContent = "Selecione um arquivo.";
+    return;
+  }
+
+  result.textContent =
+    "Arquivo selecionado: " + file.name +
+    ". Esta demonstração ainda não verifica o conteúdo.";
+}
+</script>
+</body>
+</html>
