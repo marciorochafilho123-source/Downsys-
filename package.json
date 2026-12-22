@@ -1,0 +1,12 @@
+
+{
+  "name": "downsys",
+  "version": "0.1.0",
+  "description": "Formato experimental de pacotes DOWNSYS",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 8080"
+  },
+  "author": "DOWNSYS Project",
+  "license": "MIT"
+}
