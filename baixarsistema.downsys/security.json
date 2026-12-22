@@ -1,0 +1,15 @@
+{
+  "name": "DOWNSYS Security",
+  "version": "1.0.0",
+  "security": {
+    "verify_sha256": true,
+    "verify_source": true,
+    "reject_modified_files": true,
+    "require_official_sources": true
+  },
+  "installation": {
+    "require_user_confirmation": true,
+    "check_compatibility": true,
+    "backup_before_install": true
+  }
+}
