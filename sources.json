@@ -1,0 +1,17 @@
+{
+  "name": "DOWNSYS Official Sources",
+  "sources": {
+    "android": {
+      "name": "Android Open Source Project",
+      "url": "https://source.android.com/"
+    },
+    "ios": {
+      "name": "Apple IPSW",
+      "url": "https://support.apple.com/"
+    },
+    "windows": {
+      "name": "Microsoft Windows",
+      "url": "https://www.microsoft.com/software-download/"
+    }
+  }
+}
