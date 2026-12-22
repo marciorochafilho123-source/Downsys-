@@ -1,0 +1,27 @@
+{
+  "name": "DOWNSYS System Catalog",
+  "version": "1.0.0",
+  "systems": [
+    {
+      "id": "android",
+      "name": "Android",
+      "type": "mobile",
+      "source": "https://source.android.com/",
+      "download_type": "official"
+    },
+    {
+      "id": "ios",
+      "name": "iOS",
+      "type": "mobile",
+      "source": "https://support.apple.com/",
+      "download_type": "official"
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "type": "desktop",
+      "source": "https://www.microsoft.com/software-download/",
+      "download_type": "official"
+    }
+  ]
+}
